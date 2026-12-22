@@ -1,0 +1,9 @@
+.env*
+.dev.vars*
+.wrangler/
+node_modules/
+*.key
+*.bin
+*.jar
+*keys*.txt
+*.db
